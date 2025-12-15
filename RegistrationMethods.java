@@ -1,14 +1,14 @@
 import java.util.*;
 import java.io.*;
 /**
- * Write a description of class RegistrationMethods here.
+ * Collection of methods called upon be RegistrationDemo
+ * uses CarOwner and Citizen objects
  *
- * @author (your name)
- * @version (a version number or a date)
- * @since
+ * @author Jacob Antonio
+ * @version 1.0
+ * @since 12/14/2025
  */
-public class RegistrationMethods
-{
+public class RegistrationMethods {
     private String inputFileName;
     private String outputFileName;
     final static int REG_MONTH = 4;
@@ -92,7 +92,7 @@ public class RegistrationMethods
         output.println();
         output.close();
     }
-    
+
     /**
      * generates and returns an array for
      * vehicles whose registration have expired. This is defined as registrations that
@@ -104,19 +104,19 @@ public class RegistrationMethods
         int index = 0;
         for(int i=0; i<inArray.length; i++) {
             if(time - inArray[i].getYear() * 12 - inArray[i].getMonth() >12) {
-                 counter ++;
+                counter ++;
             }
         }
         CarOwner[] temp = new CarOwner[counter];
         for(int i=0; i<inArray.length; i++) {
             if(time - inArray[i].getYear() * 12 - inArray[i].getMonth() >12) {
-                 temp[index] = inArray[i];
-                 index++;
+                temp[index] = inArray[i];
+                index++;
             }
         }
         return temp;
     }
-    
+
     /**
      *  Method that generates and returns
      * an array for vehicles whose registration will expire in three months or less
@@ -129,21 +129,21 @@ public class RegistrationMethods
         int index = 0;
         for(int i=0; i<inArray.length; i++) {
             if(time - inArray[i].getYear() * 12 - inArray[i].getMonth() >= 10 && 
-               time - inArray[i].getYear() * 12 - inArray[i].getMonth() <= 12) {
-                 counter ++;
+            time - inArray[i].getYear() * 12 - inArray[i].getMonth() <= 12) {
+                counter ++;
             }
         }
         CarOwner[] temp = new CarOwner[counter];
         for(int i=0; i<inArray.length; i++) {
             if(time - inArray[i].getYear() * 12 - inArray[i].getMonth() >= 10 && 
-               time - inArray[i].getYear() * 12 - inArray[i].getMonth() <= 12) {
-                 temp[index] = inArray[i];
-                 index++;
+            time - inArray[i].getYear() * 12 - inArray[i].getMonth() <= 12) {
+                temp[index] = inArray[i];
+                index++;
             }
         }
         return temp;
     }
-    
+
     /**
      * Getter that returns the path of the output file
      */

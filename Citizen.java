@@ -3,8 +3,9 @@
  * creates Citizen Objects
  * Citizens have first and last names
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Jacob Antonio
+ * @version 1.0
+ * @since 12/14/2025
  */
 public class Citizen
 {

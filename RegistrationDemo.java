@@ -1,10 +1,12 @@
 import java.io.IOException;
 import java.util.Arrays;
 /**
- * Write a description of class RegistrationDemo here.
+ * Prompts user to provide file input and output locations
+ * prints list of car owners, which car owners have expired registration and which will soon expire
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Jacob Antonio
+ * @version 1.0
+ * @since 12/14/2025
  */
 public class RegistrationDemo
 {
