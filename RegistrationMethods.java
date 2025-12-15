@@ -111,8 +111,8 @@ public class RegistrationMethods
         for(int i=0; i<inArray.length; i++) {
             if(time - inArray[i].getYear() * 12 - inArray[i].getMonth() >12) {
                  temp[index] = inArray[i];
+                 index++;
             }
-            index++;
         }
         return temp;
     }

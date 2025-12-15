@@ -5,8 +5,7 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class CarOwner extends Citizen
-{
+public class CarOwner extends Citizen {
     private String license;
     private int month;
     private int year;
