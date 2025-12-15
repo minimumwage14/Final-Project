@@ -10,6 +10,11 @@ import java.util.Arrays;
  */
 public class RegistrationDemo
 {
+    /**
+     * lists all car owners
+     * lists owners with expired registration
+     * lists owners with almost expired registration
+     */
     public static void main (String[] args) throws IOException {
         RegistrationMethods dmv = new RegistrationMethods();
         dmv.setFileNames();
